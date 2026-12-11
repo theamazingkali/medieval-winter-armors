@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "W W",
+    "LBL",
+    "RWR"
+  ],
+  "key": {
+    "W": { "tag": "minecraft:wool" },
+    "L": { "item": "minecraft:leather" },
+    "B": { "item": "minecraft:bone" },
+    "R": { "item": "minecraft:rabbit_hide" }
+  },
+  "result": {
+    "item": "medieval_winter:arctic_parka_chestplate"
+  }
+}

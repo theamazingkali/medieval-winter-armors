@@ -1,0 +1,19 @@
+{
+  "itemGroup.medieval_winter": "Invierno Medieval",
+  "item.medieval_winter.fur_winter_helmet": "Capucha de Piel Invernal",
+  "item.medieval_winter.fur_winter_chestplate": "Abrigo de Piel Invernal",
+  "item.medieval_winter.fur_winter_leggings": "Pantalones de Piel Invernal",
+  "item.medieval_winter.fur_winter_boots": "Botas de Piel Invernal",
+  "item.medieval_winter.lined_iron_helmet": "Yelmo de Hierro Aforrado",
+  "item.medieval_winter.lined_iron_chestplate": "Peto de Hierro Aforrado",
+  "item.medieval_winter.lined_iron_leggings": "Grebas de Hierro Aforradas",
+  "item.medieval_winter.lined_iron_boots": "Botas de Hierro Aforradas",
+  "item.medieval_winter.arctic_iron_helmet": "Capucha Ártica Reforzada",
+  "item.medieval_winter.arctic_iron_chestplate": "Abrigo Ártico Reforzado",
+  "item.medieval_winter.arctic_iron_leggings": "Pantalones Árticos Reforzados",
+  "item.medieval_winter.arctic_iron_boots": "Botas Árticas Reforzadas",
+  "item.medieval_winter.arctic_parka_helmet": "Capucha de Parka Ártica",
+  "item.medieval_winter.arctic_parka_chestplate": "Anorak de Parka Ártica",
+  "item.medieval_winter.arctic_parka_leggings": "Pantalones de Parka Ártica",
+  "item.medieval_winter.arctic_parka_boots": "Botas Mukluk Árticas"
+}

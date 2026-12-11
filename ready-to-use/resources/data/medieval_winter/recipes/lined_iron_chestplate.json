@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IRI",
+    "IWI",
+    "ILI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:rabbit_hide" },
+    "W": { "tag": "minecraft:wool" },
+    "L": { "item": "minecraft:leather" }
+  },
+  "result": {
+    "item": "medieval_winter:lined_iron_chestplate"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "III",
+    "IWI",
+    "R R"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "W": { "tag": "minecraft:wool" },
+    "R": { "item": "minecraft:rabbit_hide" }
+  },
+  "result": {
+    "item": "medieval_winter:lined_iron_helmet"
+  }
+}

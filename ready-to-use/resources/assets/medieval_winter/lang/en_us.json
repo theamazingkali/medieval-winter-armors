@@ -1,0 +1,19 @@
+{
+  "itemGroup.medieval_winter": "Medieval Winter",
+  "item.medieval_winter.fur_winter_helmet": "Fur Winter Hood",
+  "item.medieval_winter.fur_winter_chestplate": "Fur Winter Coat",
+  "item.medieval_winter.fur_winter_leggings": "Fur Winter Trousers",
+  "item.medieval_winter.fur_winter_boots": "Fur Winter Boots",
+  "item.medieval_winter.lined_iron_helmet": "Fur-Lined Iron Helmet",
+  "item.medieval_winter.lined_iron_chestplate": "Fur-Lined Iron Chestplate",
+  "item.medieval_winter.lined_iron_leggings": "Fur-Lined Iron Greaves",
+  "item.medieval_winter.lined_iron_boots": "Fur-Lined Iron Boots",
+  "item.medieval_winter.arctic_iron_helmet": "Arctic Iron Hood",
+  "item.medieval_winter.arctic_iron_chestplate": "Arctic Iron Coat",
+  "item.medieval_winter.arctic_iron_leggings": "Arctic Iron Trousers",
+  "item.medieval_winter.arctic_iron_boots": "Arctic Iron Boots",
+  "item.medieval_winter.arctic_parka_helmet": "Arctic Parka Hood",
+  "item.medieval_winter.arctic_parka_chestplate": "Arctic Parka Anorak",
+  "item.medieval_winter.arctic_parka_leggings": "Arctic Parka Trousers",
+  "item.medieval_winter.arctic_parka_boots": "Arctic Parka Mukluks"
+}

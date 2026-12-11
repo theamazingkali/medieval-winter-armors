@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LWL",
+    "WSW",
+    "R R"
+  ],
+  "key": {
+    "L": { "item": "minecraft:leather" },
+    "W": { "tag": "minecraft:wool" },
+    "S": { "item": "minecraft:string" },
+    "R": { "item": "minecraft:rabbit_hide" }
+  },
+  "result": {
+    "item": "medieval_winter:fur_winter_leggings"
+  }
+}
